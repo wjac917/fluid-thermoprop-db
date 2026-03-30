@@ -1,0 +1,4 @@
+series_id,state_point_id,property_id,raw_value,raw_unit,normalized_value,normalized_unit,uncertainty_abs,uncertainty_rel,uncertainty_unit,coverage_factor,reported_by_author,derived_by_curator,quality_grade,outlier_flag,curation_note,source_page,source_table,source_figure
+1,1,"density",1051.23,"kg/m³",1051.23,"kg/m³",0.15,0.014,"kg/m³",2.0,true,false,"A",false,"Direct from table","234","Table 2",,
+1,2,"density",1038.56,"kg/m³",1038.56,"kg/m³",0.15,0.014,"kg/m³",2.0,true,false,"A",false,,235,"Table 2",,
+2,3,"viscosity_dynamic",0.000312,"Pa·s",0.000312,"Pa·s",,1.5,"%",,true,false,"B",false,"Digitized from figure","236","","Fig.5"

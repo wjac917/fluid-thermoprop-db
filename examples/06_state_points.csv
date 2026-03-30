@@ -1,0 +1,13 @@
+series_id,temperature,temperature_original,temperature_unit,pressure,pressure_original,pressure_unit,density,density_original,density_unit,phase_label,composition_basis,along_saturation_line,equilibrium_flag,notes
+1,293.15,293.15,K,101325,0.101325,MPa,1123.45,1123.45,kg/m³,liquid,mole,true,saturation,"293.15 K, atmospheric pressure, saturated liquid"
+1,303.15,303.15,K,101325,0.101325,MPa,1098.23,1098.23,kg/m³,liquid,mole,true,saturation,
+1,313.15,313.15,K,101325,0.101325,MPa,1072.56,1072.56,kg/m³,liquid,mole,true,saturation,
+1,333.15,333.15,K,101325,0.101325,MPa,1021.34,1021.34,kg/m³,liquid,mole,true,saturation,
+1,353.15,353.15,K,101325,0.101325,MPa,965.78,965.78,kg/m³,liquid,mole,true,saturation,
+1,293.15,293.15,K,1000000,1.0,MPa,1135.67,1135.67,kg/m³,liquid,mole,false,none,"Elevated pressure 1 MPa"
+1,293.15,293.15,K,5000000,5.0,MPa,1156.89,1156.89,kg/m³,liquid,mole,false,none,"Elevated pressure 5 MPa"
+2,293.15,293.15,K,101325,0.101325,MPa,,,,liquid,mole,true,saturation,"Viscosity at 293.15 K, saturated"
+2,303.15,303.15,K,101325,0.101325,MPa,,,,liquid,mole,true,saturation,
+2,313.15,313.15,K,101325,0.101325,MPa,,,,liquid,mole,true,saturation,
+2,333.15,333.15,K,101325,0.101325,MPa,,,,liquid,mole,true,saturation,
+2,353.15,353.15,K,101325,0.101325,MPa,,,,liquid,mole,true,saturation,

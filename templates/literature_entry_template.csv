@@ -1,0 +1,2 @@
+doi,title,authors,journal,year,volume,issue,pages,document_type,pdf_path,is_extracted,notes
+"10.1016/j.fluid.2020.112345","Example: Density and viscosity of R1234yf in the liquid phase","Wang, J.; Li, X.; Zhang, Y.","Fluid Phase Equilibria",2020,515,,"112345-112356","experimental","/path/to/pdf/r1234yf_density_2020.pdf",false,"First reported measurement for this system. Sample provided by supplier."

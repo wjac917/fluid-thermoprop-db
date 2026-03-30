@@ -1,0 +1,2 @@
+system_name,system_type,primary_substance_id,composition_description,composition_json,nominal_mole_fraction,measured_mole_fraction,is_azeotropic,notes
+"pure_r1234yf","pure",1,"Pure R1234yf","[{\"substance_id\": 1, \"mole_fraction\": 1.0}]","[{\"substance_id\": 1, \"mole_fraction\": 1.0}]","[{\"substance_id\": 1, \"mole_fraction\": 0.9995}]",false,"纯物质系统，主物质 R1234yf"

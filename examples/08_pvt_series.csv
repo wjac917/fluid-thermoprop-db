@@ -1,0 +1,2 @@
+experiment_series_id,variable_format,temperature_unit,pressure_unit,density_unit
+1,"T_P_rho","K","MPa","kg/m³"

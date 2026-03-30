@@ -1,0 +1,13 @@
+series_id,state_point_id,property_id,raw_value,raw_unit,normalized_value,normalized_unit,uncertainty_abs,uncertainty_rel,uncertainty_unit,coverage_factor,reported_by_author,derived_by_curator,quality_grade,outlier_flag,curation_note,source_page,source_table,source_figure
+1,1,"density",1123.45,kg/m³,1123.45,kg/m³,0.15,0.013,kg/m³,2.0,true,false,"A",false,"Direct table value","234","Table 3",
+1,2,"density",1098.23,kg/m³,1098.23,kg/m³,0.14,0.013,kg/m³,2.0,true,false,"A",false,,235,"Table 3",
+1,3,"density",1072.56,kg/m³,1072.56,kg/m³,0.14,0.013,kg/m³,2.0,true,false,"A",false,,235,"Table 3",
+1,4,"density",1021.34,kg/m³,1021.34,kg/m³,0.13,0.013,kg/m³,2.0,true,false,"A",false,,236,"Table 3",
+1,5,"density",965.78,kg/m³,965.78,kg/m³,0.12,0.012,kg/m³,2.0,true,false,"A",false,,236,"Table 3",
+1,6,"density",1135.67,kg/m³,1135.67,kg/m³,0.20,0.018,kg/m³,2.0,true,false,"A",false,,237,"Table 3",
+1,7,"density",1156.89,kg/m³,1156.89,kg/m³,0.25,0.022,kg/m³,2.0,true,false,"B",false,"5 MPa data shows slight deviation from trend",237,"Table 3",
+2,8,"viscosity_dynamic",0.000192,mPa·s,0.000192,Pa·s,,1.5,mPa·s,,true,false,"A",false,"From Table 4",238,"Table 4",
+2,9,"viscosity_dynamic",0.000171,mPa·s,0.000171,Pa·s,,1.5,mPa·s,,true,false,"A",false,,238,"Table 4",
+2,10,"viscosity_dynamic",0.000153,mPa·s,0.000153,Pa·s,,1.5,mPa·s,,true,false,"A",false,,238,"Table 4",
+2,11,"viscosity_dynamic",0.000121,mPa·s,0.000121,Pa·s,,1.5,mPa·s,,true,false,"A",false,,239,"Table 4",
+2,12,"viscosity_dynamic",0.000098,mPa·s,0.000098,Pa·s,,1.5,mPa·s,,true,false,"A",false,,239,"Table 4",

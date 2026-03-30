@@ -1,0 +1,3 @@
+reference_id,system_id,sample_id,property_id,series_description,method_name,apparatus,source_type,source_locator,phase_region,temperature_range,pressure_range,is_pvt_series,notes
+1,1,1,"density","Liquid density measurements for pure R1234yf from 293 K to 353 K at pressures up to 10 MPa","vibrating tube densitometer","Anton Paar DMA 5000","table","Table 3","liquid","293 K - 353 K","0.1 MPa - 10 MPa",false,"Sample purity 99.95 mol%. Apparatus calibrated with deionized water and standard oils."
+1,1,1,"viscosity_dynamic","Dynamic viscosity measurements for pure R1234yf from 293 K to 353 K","rolling ball viscometer","Anton Paar AMVn","table","Table 4","liquid","293 K - 353 K","0.1 MPa - 5 MPa",false," viscosity measured using rolling ball method at controlled temperature."

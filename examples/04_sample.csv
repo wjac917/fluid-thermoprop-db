@@ -1,0 +1,2 @@
+system_id,sample_name,purity,purity_type,supplier,water_content,impurity_note,pretreatment,degassing,drying,notes
+1,"R1234yf pure sample","0.9995","mole_fraction","Zhejiang Refrigerant Co., China",5.2,"Total impurities < 0.05% including air and other HFOs","None required - commercial sample as received","Degassed by three freeze-pump-thaw cycles","Dried over molecular sieves (3A) for 24h","Commercial sample, used without further purification"

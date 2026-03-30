@@ -1,0 +1,37 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:14-alpine
+    container_name: thermoprop-db
+    environment:
+      POSTGRES_DB: thermoprop
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: thermoprop_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./db:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # 可选：pgAdmin 管理界面
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: thermoprop-pgadmin
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@thermoprop.local
+      PGADMIN_DEFAULT_PASSWORD: admin_password
+    ports:
+      - "5050:80"
+    depends_on:
+      - postgres
+    profiles:
+      - admin
+
+volumes:
+  postgres_data:

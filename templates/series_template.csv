@@ -1,0 +1,2 @@
+reference_id,system_id,sample_id,property_id,series_description,method_name,apparatus,source_type,source_locator,phase_region,temperature_range,pressure_range,is_pvt_series,notes
+1,1,1,"density","Liquid density measurements for pure R1234yf","vibrating tube densitometer","Anton Paar DMA 5000","table","Table 2","liquid","283 K - 353 K","0.1 MPa - 10 MPa",false,"Measured at atmospheric pressure and elevated pressures"

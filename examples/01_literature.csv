@@ -1,0 +1,2 @@
+doi,title,authors,journal,year,volume,issue,pages,document_type,pdf_path,is_extracted,notes
+"10.1016/j.fluid.2020.112345","Density and viscosity of 2,3,3,3-tetrafluoropropene (R1234yf) in the liquid phase","Wang, J.; Li, X.; Zhang, Y.","Fluid Phase Equilibria",2020,513,"3","112345-112356","experimental","/data/papers/r1234yf_density_viscosity_2020.pdf",false,"First comprehensive measurement of R1234yf thermophysical properties. Sample purity 99.95%."

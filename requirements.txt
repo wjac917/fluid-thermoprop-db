@@ -1,0 +1,12 @@
+# PostgreSQL 数据库驱动
+psycopg2-binary>=2.9.9
+
+# 数据处理
+pandas>=2.0.0
+openpyxl>=3.1.0       # Excel 支持
+
+# 单元测试
+pytest>=7.4.0
+
+# 开发工具
+python-dotenv>=1.0.0
